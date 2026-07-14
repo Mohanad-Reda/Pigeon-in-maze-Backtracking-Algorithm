@@ -1,0 +1,48 @@
+# ===========================
+# Visual Studio
+# ===========================
+
+.vs/
+bin/
+obj/
+
+# ===========================
+# User-specific files
+# ===========================
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ===========================
+# Build output
+# ===========================
+
+Debug/
+Release/
+x64/
+x86/
+
+# ===========================
+# Visual Studio cache
+# ===========================
+
+*.cache
+*.ilk
+*.pdb
+*.ipch
+
+# ===========================
+# Windows
+# ===========================
+
+Thumbs.db
+Desktop.ini
+
+# ===========================
+# ReSharper (if installed)
+# ===========================
+
+_ReSharper*/
+*.DotSettings.user
